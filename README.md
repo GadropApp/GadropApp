@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://gadrop.com/">
-    <img src="https://res.cloudinary.com/f4j9nahp/image/upload/v1797724241/logo.png" alt="Gadrop" width="300" />
+    <img src="https://res.cloudinary.com/f4j9nahp/image/upload/v1797728957/logo.png" alt="Gadrop" width="300" />
   </a>
   <h1>Gadrop</h1>
   <p><strong>Del catálogo de Amazon a tu publicación en Mercado Libre</strong></p>
